@@ -8,10 +8,6 @@ import numpy as np
 # Use the new redesigned backend
 import braille_backend_v2 as bb
 
-print("=" * 90)
-print("REDESIGNED BRAILLE BACKEND - TEST SUITE")
-print("=" * 90)
-
 # Set pandas backend
 pd.options.plotting.backend = 'braille_backend_v2'
 
